@@ -22,6 +22,93 @@ a {
 
 .menu-container {
   margin-left: 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.search-toggle,
+.search-close {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.search-toggle {
+  position: relative;
+  z-index: 1001;
+}
+
+.search-toggle img,
+.search-row img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(1.5);
+}
+
+.search-panel {
+  width: 100%;
+  max-width: none;
+  padding: 64px clamp(20px, 10vw, 96px) 48px;
+  border: 0;
+  background: #202124;
+  color: #fff;
+}
+
+.search-panel::backdrop {
+  background: rgb(0 0 0 / 45%);
+}
+
+.search-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-family: inherit;
+  font-size: 32px;
+  line-height: 1;
+}
+
+.search-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.search-row img {
+  width: 32px;
+  height: 32px;
+}
+
+.search-row input {
+  width: 100%;
+  min-width: 0;
+  padding: 4px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-family: inherit;
+  font-size: clamp(24px, 6vw, 36px);
+}
+
+.search-row input::placeholder {
+  color: #ccc;
+}
+
+.search-row input::-webkit-search-cancel-button {
+  filter: brightness(0) invert(1);
+}
+
+.search-toggle:focus-visible,
+.search-close:focus-visible,
+.search-row input:focus-visible {
+  outline: 1px solid #ccc;
+  outline-offset: 2px;
 }
 
 .nav-links {
@@ -161,6 +248,10 @@ a {
 }
 
 @media (min-width: 48em) {
+  .menu-container {
+    gap: 32px;
+  }
+
   .nav-toggle-label {
     display: none;
   }

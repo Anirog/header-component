@@ -18,6 +18,9 @@
             </div>
 
             <div class="menu-container">
+                <button type="button" class="search-toggle" aria-label="Open search" aria-haspopup="dialog" aria-controls="search-panel">
+                    <img src="images/magnifying-glass.svg" alt="">
+                </button>
                 <input type="checkbox" id="nav-toggle" class="nav-toggle" />
                 <label for="nav-toggle" class="nav-toggle-label">
                     <span class="hamburger"></span>
@@ -32,6 +35,14 @@
             </div>
         </div>
 
+        <dialog class="search-panel" id="search-panel" aria-label="Site search">
+            <button type="button" class="search-close" aria-label="Close search">×</button>
+            <div class="search-row">
+                <img src="images/magnifying-glass.svg" alt="">
+                <input type="search" aria-label="Search" placeholder="Search" autofocus>
+            </div>
+        </dialog>
+
         <!-- Add your own content here (keep the header-container above) -->
 
         <div class="article">
@@ -39,6 +50,27 @@
         </div>
 
     </div>
+    <script>
+        const searchToggle = document.querySelector('.search-toggle');
+        const searchPanel = document.querySelector('#search-panel');
+        const searchClose = document.querySelector('.search-close');
+        const searchField = searchPanel.querySelector('input');
+        const navToggle = document.querySelector('#nav-toggle');
+
+        searchToggle.addEventListener('click', () => {
+            navToggle.checked = false;
+            searchPanel.showModal();
+        });
+
+        searchClose.addEventListener('click', () => searchPanel.close());
+        searchField.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && !event.isComposing) {
+                event.preventDefault();
+                searchPanel.close();
+            }
+        });
+        searchPanel.addEventListener('close', () => searchToggle.focus());
+    </script>
 </body>
 
 </html>
