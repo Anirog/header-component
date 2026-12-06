@@ -9,7 +9,7 @@
 /* Headings Start */
 
 .blog-post h1 {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Courier New', monospace;
   font-size: 24px;
   font-weight: 500;
   color: #ffffff;
@@ -48,7 +48,7 @@
 }
 
 .post-content ol {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Courier New', monospace;
   font-size: 18px;
   line-height: 1.6;
   color: #ffffff;
@@ -58,7 +58,7 @@
 }
 
 .post-content ul {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Courier New', monospace;
   font-size: 18px;
   line-height: 1.6;
   color: #ffffff;
@@ -89,7 +89,7 @@
 }
 
 .back-link {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Courier New', monospace;
   font-size: 16px;
   color: #8ab4f8;
   text-decoration: none;
@@ -109,7 +109,7 @@
 }
 
 .post-meta {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Courier New', monospace;
   font-size: 14px;
   font-weight: 400;
   color: #ababab;
@@ -127,7 +127,7 @@ figure img {
 }
 
 .post-content p {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Courier New', monospace;
   font-size: 18px;
   line-height: 1.6;
   color: #ffffff;
@@ -184,7 +184,7 @@ figure img {
 /* Blockquote Styling Start */
 
 .post-content blockquote {
-  font-family: Georgia, serif;
+  font-family: 'Courier New', monospace;
   font-size: 1.18rem;
   color: #bdbdbd;
   background: #232428;
@@ -197,7 +197,7 @@ figure img {
 }
 
 .post-content blockquote p {
-  font-family: Georgia, serif;
+  font-family: 'Courier New', monospace;
   margin: 0;
 }
 
@@ -231,7 +231,7 @@ figure img {
 }
 
 .post-nav a {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Courier New', monospace;
   font-size: 16px;
   color: #8ab4f8;
   text-decoration: none;
@@ -287,7 +287,7 @@ figure img {
 }
 
 .blog-title {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Courier New', monospace;
   font-size: 24px;
   font-weight: 700;
   color: #ffffff;
@@ -328,7 +328,7 @@ figure img {
 }
 
 .blog-excerpt {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Courier New', monospace;
   font-size: 16px;
   line-height: 1.6;
   color: #ccc;
@@ -438,7 +438,7 @@ html {
 
 body {
   background-color: #202124;
-  font-family: "Space Grotesk", sans-serif;
+  font-family: 'Courier New', monospace;
 }
 
 a {
@@ -769,7 +769,7 @@ img {
   width: 95%;
   max-width: 420px;
   border-radius: 10px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Courier New', monospace;
   color: #fff;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.24);
 }
@@ -805,7 +805,7 @@ img {
 .modal-content input[type="email"],
 .modal-content select,
 .modal-content textarea {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Courier New', monospace;
   font-size: 17px;
   width: 100%;
   padding: 12px;
@@ -821,7 +821,7 @@ img {
 
 /* Submit Button */
 .modal-content input[type="submit"] {
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Courier New', monospace;
   font-size: 16px;
   background-color: #3897d3;
   color: white;
@@ -838,7 +838,7 @@ img {
 
 .safetext {
   font-size: 16px;
-  font-family: 'Space Grotesk', sans-serif;
+  font-family: 'Courier New', monospace;
   color: #ffffff;
   margin-bottom: 12px;
 }
