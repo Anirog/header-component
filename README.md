@@ -19,7 +19,13 @@ Add your own page content in `index.html` after the `.header-container` block. Y
 
 ## Run locally
 
-Open `index.html` in a browser. No build tools or dependencies are required.
+With Python 3 installed, run:
+
+```sh
+sh serve.sh
+```
+
+Open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser. Press Ctrl+C in the terminal to stop the server. To use a different port, pass it as an argument, for example `sh serve.sh 8001`.
 
 ## Files
 
