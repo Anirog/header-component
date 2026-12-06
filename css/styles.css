@@ -115,6 +115,10 @@ a {
   width: 30px;
 }
 
+.article {
+  margin: 0 16px;
+}
+
 @keyframes fadeSlideIn {
   from {
     opacity: 0;
