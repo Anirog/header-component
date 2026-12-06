@@ -56,17 +56,39 @@
         const searchClose = document.querySelector('.search-close');
         const searchField = searchPanel.querySelector('input');
         const navToggle = document.querySelector('#nav-toggle');
+        let searchClosing = false;
+
+        async function closeSearch() {
+            if (searchClosing) return;
+            searchClosing = true;
+
+            const animations = searchPanel.getAnimations({ subtree: true });
+            for (const animation of animations) {
+                animation.reverse();
+            }
+
+            if (animations.length) {
+                await Promise.allSettled(animations.map(animation => animation.finished));
+            }
+
+            searchPanel.close();
+            searchClosing = false;
+        }
 
         searchToggle.addEventListener('click', () => {
             navToggle.checked = false;
             searchPanel.showModal();
         });
 
-        searchClose.addEventListener('click', () => searchPanel.close());
+        searchClose.addEventListener('click', closeSearch);
+        searchPanel.addEventListener('cancel', (event) => {
+            event.preventDefault();
+            closeSearch();
+        });
         searchField.addEventListener('keydown', (event) => {
             if (event.key === 'Escape' && !event.isComposing) {
                 event.preventDefault();
-                searchPanel.close();
+                closeSearch();
             }
         });
         searchPanel.addEventListener('close', () => searchToggle.focus());

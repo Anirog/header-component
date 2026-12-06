@@ -65,6 +65,38 @@ a {
   background: rgb(0 0 0 / 45%);
 }
 
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeSearchBackdrop {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .search-panel[open] {
+    animation: fadeSlideIn 300ms ease both;
+  }
+
+  .search-panel[open]::backdrop {
+    animation: fadeSearchBackdrop 300ms ease both;
+  }
+}
+
 .search-close {
   position: absolute;
   top: 16px;
@@ -211,18 +243,6 @@ a {
     font-size: 18px;
     font-weight: 600;
     text-decoration: none;
-  }
-
-  @keyframes fadeSlideIn {
-    from {
-      opacity: 0;
-      transform: translateY(-10px);
-    }
-
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
   }
 
   .nav-toggle:checked ~ .nav-links a {
