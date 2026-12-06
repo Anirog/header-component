@@ -4,14 +4,17 @@
 
 # Header Component
 
-A responsive header component built with plain HTML and CSS.
+A responsive header component built with plain HTML, CSS and a little JavaScript.
 
 ## Features
 
 - Logo linking to the home page.
 - CSS-only hamburger menu with a full-screen mobile navigation overlay.
 - Inline navigation links on screens at least 48em wide.
+- A magnifying glass opens a full-width search panel on mobile and desktop. The field takes focus automatically and has a clear button. Close the panel with the X or Escape.
 - Courier New typography and a dark background.
+
+The search field accepts text. Search results are planned for a later update.
 
 ## Customise
 
@@ -29,8 +32,9 @@ Open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser. Press Ctrl+
 
 ## Files
 
-- `index.html` — header markup.
-- `css/styles.css` — layout, responsive styles and menu interaction.
+- `index.html` — header markup and search panel behaviour.
+- `css/styles.css` — layout, responsive styles and menu and search panel styling.
+- `images/magnifying-glass.svg` — search icon.
 - `images/logo.png` — header logo.
 - `images/closed.png` — mobile menu closed state screenshot.
 - `images/open.png` — mobile menu open state screenshot.
