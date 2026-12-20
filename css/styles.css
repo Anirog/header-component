@@ -118,7 +118,7 @@ a {
 }
 
 .search-row input {
-  width: 100%;
+  flex: 1;
   min-width: 0;
   padding: 4px;
   border: 0;
@@ -136,8 +136,29 @@ a {
   filter: brightness(0) invert(1);
 }
 
+.search-submit {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.search-submit[hidden] {
+  display: none;
+}
+
+.search-submit img {
+  filter: invert(1);
+}
+
 .search-toggle:focus-visible,
 .search-close:focus-visible,
+.search-submit:focus-visible,
 .search-row input:focus-visible {
   outline: 1px solid #ccc;
   outline-offset: 2px;

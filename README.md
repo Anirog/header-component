@@ -11,10 +11,10 @@ A responsive header component built with plain HTML, CSS and a little JavaScript
 - Logo linking to the home page.
 - CSS-only hamburger menu with a full-screen mobile navigation overlay.
 - Inline navigation links on screens at least 48em wide.
-- A magnifying glass opens a full-width search panel on mobile and desktop. The field takes focus automatically and has a clear button. Close the panel with the X or Escape.
+- A magnifying glass opens a full-width search panel on mobile and desktop. The field takes focus automatically and has a clear button. An arrow appears when text is entered; close the panel with the X or Escape.
 - Courier New typography and a dark background.
 
-The search field accepts text. Search results are planned for a later update.
+The search field accepts text, but submitting it does not yet perform a search. Search results are planned for a later update.
 
 ## Customise
 
@@ -35,6 +35,7 @@ Open [http://127.0.0.1:8000](http://127.0.0.1:8000) in your browser. Press Ctrl+
 - `index.html` — header markup and search panel behaviour.
 - `css/styles.css` — layout, responsive styles and menu and search panel styling.
 - `images/magnifying-glass.svg` — search icon.
+- `images/arrow-right.svg` — search submit icon.
 - `images/logo.png` — header logo.
 - `images/closed.png` — mobile menu closed state screenshot.
 - `images/open.png` — mobile menu open state screenshot.

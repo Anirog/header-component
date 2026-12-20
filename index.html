@@ -37,10 +37,13 @@
 
         <dialog class="search-panel" id="search-panel" aria-label="Site search">
             <button type="button" class="search-close" aria-label="Close search">×</button>
-            <div class="search-row">
+            <form class="search-row" role="search">
                 <img src="images/magnifying-glass.svg" alt="">
-                <input type="search" aria-label="Search" placeholder="Search" autofocus>
-            </div>
+                <input type="search" name="q" aria-label="Search" placeholder="Search" autofocus>
+                <button type="submit" class="search-submit" aria-label="Submit search" hidden>
+                    <img src="images/arrow-right.svg" alt="">
+                </button>
+            </form>
         </dialog>
 
         <!-- Add your own content here (keep the header-container above) -->
@@ -55,8 +58,17 @@
         const searchPanel = document.querySelector('#search-panel');
         const searchClose = document.querySelector('.search-close');
         const searchField = searchPanel.querySelector('input');
+        const searchForm = searchPanel.querySelector('form');
+        const searchSubmit = searchPanel.querySelector('.search-submit');
         const navToggle = document.querySelector('#nav-toggle');
         let searchClosing = false;
+
+        searchField.addEventListener('input', () => {
+            searchSubmit.hidden = !searchField.value.trim();
+        });
+        searchForm.addEventListener('submit', (event) => {
+            event.preventDefault();
+        });
 
         async function closeSearch() {
             if (searchClosing) return;
